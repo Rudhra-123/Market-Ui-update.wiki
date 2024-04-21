@@ -113,6 +113,7 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
                         </div>
                     </div>
                 </div>
-![Screenshot 2024-04-21 183123](https://github.com/Rudhra-123/Market-Ui-update/assets/107144364/45ec6605-dc73-474c-b341-2607cd14903e)
+![Screenshot 2024-04-21 183123](https://github.com/Rudhra-123/Market-Ui-update/assets/107144364/793f612c-2da8-4e90-872e-cce8aa6436cb)
+
 
 
